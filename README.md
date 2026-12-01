@@ -1,16 +1,24 @@
-## Hi there 👋
+<img src="https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/image/computer-illustration.png" alt="ilustração de um computador" width="400" align="right">
 
-<!--
-**Samuel-Bernardi-Sa/Samuel-Bernardi-Sa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="left">
+  Hello, my name's Samuel. I'm a first period Computer Science student, currently working on my academical project "Bússola do fluxo urbano.".
+</p>
 
-Here are some ideas to get you started:
+<p align="left">
+  🦄 Languages: Python, C++, JavaScript
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="left">
+  💼 Tools: VS Code, Arduino IDE
+</p>
+
+<p align="left">
+  💌 You may contact me here: ⤵️
+</p>
+
+<p align="left">
+  <a href="mailto:sbs@cesar.school" title="Gmail">
+  <img src="https://img.shields.io/badge/-Gmail-FF0000?style=flat-square&labelColor=FF0000&logo=gmail&logoColor=white" alt="Gmail"/></a>
+  <a href="https://www.linkedin.com/in/SEU-USUARIO" title="LinkedIn">
+  <img src="https://img.shields.io/badge/-Linkedin-0e76a8?style=flat-square" alt="LinkedIn"/></a>
+</p>
