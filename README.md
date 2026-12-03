@@ -19,6 +19,6 @@
 <p align="left">
   <a href="mailto:sbs@cesar.school" title="Gmail">
   <img src="https://img.shields.io/badge/-Gmail-FF0000?style=flat-square&labelColor=FF0000&logo=gmail&logoColor=white" alt="Gmail"/></a>
-  <a href="https://www.linkedin.com/in/SEU-USUARIO" title="LinkedIn">
+  <a href="https://www.linkedin.com/in/samuel-bernardi-sá" title="LinkedIn">
   <img src="https://img.shields.io/badge/-Linkedin-0e76a8?style=flat-square" alt="LinkedIn"/></a>
 </p>
